@@ -1,0 +1,44 @@
+{
+  "name": "djerelo-webpack",
+  "version": "1.0.0",
+  "description": "Static Djerelo layout migrated to Webpack (SCSS, images, fonts, hashing).",
+  "type": "module",
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "webpack serve --mode development --env development",
+    "build": "webpack --mode production",
+    "clean": "rimraf dist"
+  },
+  "keywords": [
+    "gulp",
+    "scss",
+    "browser-sync",
+    "frontend"
+  ],
+  "author": "Oleksandr Bielik",
+  "license": "ISC",
+  "devDependencies": {
+    "clean-webpack-plugin": "^4.0.0",
+    "css-loader": "^6.8.1",
+    "csv-loader": "^3.0.3",
+    "html-loader": "^5.1.0",
+    "html-webpack-plugin": "^5.5.1",
+    "mini-css-extract-plugin": "^2.7.6",
+    "rimraf": "^5.0.0",
+    "sass": "^1.74.1",
+    "sass-loader": "^13.3.2",
+    "style-loader": "^3.3.3",
+    "webpack": "^5.88.2",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^4.15.1",
+    "xml-loader": "^1.2.1"
+  },
+  "browserslist": [
+    "last 2 versions",
+    "> 0.5%",
+    "not dead"
+  ],
+  "dependencies": {
+    "lodash-es": "^4.18.1"
+  }
+}
